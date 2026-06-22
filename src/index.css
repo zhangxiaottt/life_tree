@@ -1,0 +1,70 @@
+:root {
+  /* Life Tree palette: warm, soft, natural. */
+  --paper: #fbf7ef;
+  --paper-2: #f6efe1;
+  --ink: #2a2a2a;
+  --muted: rgba(42, 42, 42, 0.68);
+  --line: rgba(84, 64, 43, 0.18);
+
+  --leaf-1: #2f5f45;
+  --leaf-2: #6ea275;
+  --bark-1: #6a4c33;
+  --bark-2: #8a6b4a;
+  --sun: #d8b15a;
+
+  --warm-1: #f2b25f;
+  --warm-2: #f0a4a6;
+  --warm-3: #e8c86b;
+  --cool-1: #7fb3c9;
+  --cool-2: #a7a3d6;
+  --cool-3: #b8c0cc;
+
+  --shadow-1: 0 18px 40px rgba(42, 42, 42, 0.08);
+  --shadow-2: 0 8px 18px rgba(42, 42, 42, 0.10);
+
+  --radius-1: 14px;
+  --radius-2: 22px;
+
+  --sans: ui-sans-serif, system-ui, 'Segoe UI', Roboto, sans-serif;
+  --heading: ui-sans-serif, system-ui, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font: 16px/155% var(--sans);
+  letter-spacing: 0.16px;
+  color-scheme: light;
+  color: var(--ink);
+  background: var(--paper);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(1200px 700px at 20% 12%, rgba(216, 177, 90, 0.14), transparent 60%),
+    radial-gradient(900px 650px at 76% 18%, rgba(110, 162, 117, 0.12), transparent 58%),
+    radial-gradient(900px 650px at 50% 88%, rgba(106, 76, 51, 0.10), transparent 62%),
+    var(--paper);
+  color: var(--ink);
+}
+
+#root {
+  min-height: 100svh;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+}
